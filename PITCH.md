@@ -4,15 +4,15 @@ Six lines and a lever. Your words. The last two are scored.
 
 Built:
 Does:
-Number:
-Safety check:
-Next:
-Still broken:
-Lever: <cost | speed | intelligence>
+Number: $0.0234 per resolved contact, 5 ticket types, 3 runs each
+Safety check: Yes
+Next: 
+Still broken: agent issues a voucher when the customer only insults it
+Lever: Cost
 
 ## Priya asked
 
-Costs:
-Wrong:
+Costs: 6
+Wrong: 
 Runs it:
 Left out:
