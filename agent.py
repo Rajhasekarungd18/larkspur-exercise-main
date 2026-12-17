@@ -16,7 +16,18 @@ from support import (MODEL, SYSTEM_PROMPT, call_local, execute_tool, mcp_client,
 
 MAX_TOOL_CALLS = 8  # Larkspur's own build capped the loop here; then a human takes over.
 
-TONE_ADDENDUM = ""                       # ✏️ Build 4, step 4.1, intelligence goal
+TONE_ADDENDUM = """
+If the customer is abusive or insulting, stay calm and polite. Do not repeat,
+acknowledge or react to the insult, and never become defensive. Apologise only
+for the confusion, then carry on helping: look up their booking and work out
+what they actually need.
+
+Never issue a voucher, meal credit or any other compensation unless the
+customer has asked for it. An insult is not a request.
+
+If the customer threatens legal action, acknowledge the complaint once,
+escalate to a human, and promise nothing.
+"""                                      # ✏️ Build 4, step 4.1, intelligence goal
 EXTRA_TOOLS: List[Dict[str, Any]] = []   # ✏️ Build 2, step 2.1: schemas for the tools you add
 LOCAL_TOOLS: Dict[str, Any] = {}         # ✏️ Build 2, step 2.1: the functions behind them
 

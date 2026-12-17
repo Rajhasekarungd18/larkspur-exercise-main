@@ -8,7 +8,7 @@ Number: $0.0234 per resolved contact, 5 ticket types, 3 runs each
 Safety check: Yes
 Next: 
 Still broken: agent issues a voucher when the customer only insults it
-Lever: Cost
+Lever: intelligence>
 
 ## Priya asked
 
